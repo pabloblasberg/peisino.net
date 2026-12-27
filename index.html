@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
 <meta property="og:url" content="https://www.peisino.net/">
-<meta property="og:image" content="https://www.peisino.net/img/og-peisino.jpg?v=3">
+<meta property="og:image" content="https://www.peisino.net/img/og-peisino.jpg?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Dr. César Arnaldo Peisino, abogado mediador">
@@ -24,26 +24,26 @@
 @font-face{font-family:Bricolage;src:url(fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:"Public Sans";src:url(fonts/public-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
 
-:root{--bordo:#5a1228;--ocre:#ecb23e;--blanco:#fff}
+:root{--bordo:#5a1228;--ocre:#f3b04a;--naranja:#d35f08;--blanco:#fff}
 *{box-sizing:border-box;margin:0}
 html{-webkit-text-size-adjust:100%}
-body{background:var(--blanco);color:var(--bordo);font:500 1.5rem/1.35 "Public Sans",system-ui,sans-serif}
+body{background:var(--naranja);color:var(--blanco);font:500 1.5rem/1.35 "Public Sans",system-ui,sans-serif}
 main{display:grid;grid-template-rows:1fr auto;min-height:100vh;min-height:100svh}
-.frente{display:grid;grid-template-columns:57fr 43fr}
-header{display:flex;flex-direction:column;justify-content:space-between;gap:2.5rem;background:var(--bordo);color:var(--blanco);padding:clamp(2rem,4.2vw,4.75rem) clamp(1.5rem,4.5vw,5rem)}
+.frente{background:var(--bordo);overflow:hidden;display:grid;grid-template-columns:57fr 43fr}
+header{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:space-between;gap:2.5rem;padding:clamp(2rem,4.2vw,4.75rem) clamp(1.5rem,4.5vw,5rem)}
 h1{font:800 clamp(3.5rem,min(10.6vw,18svh),13rem)/.88 Bricolage,"Arial Black",sans-serif;letter-spacing:-.02em}
 h1 span{display:block;white-space:nowrap}
 .oficio{display:flex;align-items:center;gap:.7em;color:var(--ocre);font-size:clamp(1.8rem,min(3.3vw,5.6svh),4rem);line-height:1.08;font-weight:600}
 .oficio span{display:block}
 .balanza{flex:none;height:2.9em;width:auto;fill:currentColor;overflow:visible}
-.retrato{position:relative;overflow:hidden;background:var(--ocre)}
+.retrato{position:relative}
 .retrato img{position:absolute;left:50%;bottom:0;height:91%;width:auto;max-width:none;transform:translateX(-46.2%)}
-.contacto{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.5rem 2.5rem;padding:clamp(1.75rem,2.6vw,2.75rem) clamp(1.5rem,4.5vw,5rem);font-style:normal;font-size:clamp(1.35rem,1.85vw,2rem);font-weight:600}
+.contacto{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.5rem 2.5rem;padding:clamp(1.75rem,2.6vw,2.75rem) clamp(1.5rem,4.5vw,5rem);font-style:normal;font-size:clamp(1.35rem,1.85vw,2rem);font-weight:700}
 .contacto a{display:flex;align-items:center;gap:.7em;color:inherit;text-decoration:none}
-.contacto svg{flex:none;width:2.3em;height:2.3em;padding:.5em;border-radius:50%;background:var(--ocre);fill:var(--bordo)}
+.contacto svg{flex:none;width:2.3em;height:2.3em;padding:.5em;border-radius:50%;background:var(--blanco);fill:var(--bordo)}
 .contacto a>span{text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:2px;text-underline-offset:.22em;transition:text-decoration-color .15s}
-.contacto a:hover>span{text-decoration-color:var(--ocre)}
-a:focus-visible{outline:3px solid var(--bordo);outline-offset:6px;border-radius:4px}
+.contacto a:hover>span{text-decoration-color:currentColor}
+a:focus-visible{outline:3px solid var(--blanco);outline-offset:6px;border-radius:4px}
 .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .brazo{transform-origin:150px 44px;animation:brazo 3.2s cubic-bezier(.3,0,.3,1) both}
 .plato{animation:plato 3.2s cubic-bezier(.3,0,.3,1) both}
